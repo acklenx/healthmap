@@ -1,5 +1,7 @@
 # Score
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=georgia-restaurant-scores)
+
 Health department inspection scores for restaurants near you, as a phone-sized
 list. Covers **Cobb, Cherokee and Fulton** counties in Georgia.
 
